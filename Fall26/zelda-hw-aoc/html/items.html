@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/items.css">
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js" defer></script>
+    <script src="../javascript/items.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <img src="../images/AoC-Logo.png">
+        <h1>Age of Calamity Mission and Item Guide</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="missions.html">Mission Map</a>
+            <a href="items.html">Item Search</a>
+        </nav>
+    </header>
+    <div class="ItemSelection">
+        <div class="ItemNav">
+            <button class="CategoryButton selected" data-category="Fruits" title="Fruits">
+                <img src="../images/Fruit/FruitIcon.png" alt="Fruits">
+            </button>
+            <button class="CategoryButton" data-category="Mushrooms" title="Mushrooms">
+                <img src="../images/Mushrooms/MushroomsIcon.png" alt="Mushrooms">
+            </button>
+            <button class="CategoryButton" data-category="Plants" title="Plants">
+                <img src="../images/Incomplete/Plants/PlantsIcon.png" alt="Plants">
+            </button>
+            <button class="CategoryButton" data-category="Meat" title="Meat">
+                <img src="../images/Incomplete/Meat/MeatIcon.png" alt="Meat">
+            </button>
+            <button class="CategoryButton" data-category="Miscellaneous" title="Miscellaneous">
+                <img src="../images/Incomplete/Miscellaneous/MiscIcon.png" alt="Miscellaneous">
+            </button>
+            <button class="CategoryButton" data-category="Fish" title="Fish">
+                <img src="../images/Incomplete/Fish/FishIcon.png" alt="Fish">
+            </button>
+            <button class="CategoryButton" data-category="Critters" title="Critters">
+                <img src="../images/Incomplete/Critters/CrittersIcon.png" alt="Critters">
+            </button>
+            <button class="CategoryButton" data-category="Stones" title="Stones">
+                <img src="../images/Incomplete/Stones/StonesIcon.png" alt="Stones">
+            </button>
+            <button class="CategoryButton" data-category="Monster Parts" title="Monster Parts">
+                <img src="../images/Incomplete/Monster Parts/MonsterPartsIcon.png" alt="Monster Parts">
+            </button>
+            <button class="CategoryButton" data-category="Ancient Parts" title="Ancient Parts">
+                <img src="../images/Incomplete/Ancient Parts/AncientPartsIcon.png" alt="Ancient Parts">
+            </button>
+            <button class="CategoryButton" data-category="DLC Ancient Parts" title="DLC Items">
+                <img src="../images/Incomplete/DLC Items/AncientPartsDLCIcon.png" alt="DLC Items">
+            </button>
+            <button class="CategoryButton" data-category="Trophies/Reports" title="Trophies and Reports">
+                <img src="../images/Incomplete/Trophies/TrophiesIcon.png" alt="Trophies and Reports">
+            </button>
+            <button class="CategoryButton" data-category="All" title="All Items">
+                <img src="../images/AllItemsIcon.png" alt="All Items">
+            </button>
+        </div>
+        <div class="ItemArray">
+            <div class="Fruits category-items" data-category="Fruits">
+                <button class="Item" data-item="Hearty Durian">
+                    <img src="../images/Fruit/Hearty_Durian.png" alt="Hearty Durian">
+                </button>
+                <button class="Item" data-item="Palm Fruit">
+                    <img src="../images/Fruit/Palm_Fruit.png" alt="Palm Fruit">
+                </button>
+                <button class="Item" data-item="Wildberry">
+                    <img src="../images/Fruit/Wildberry.png" alt="Wildberry">
+                </button>
+                <button class="Item" data-item="Hydromelon">
+                    <img src="../images/Fruit/Hydromelon.png" alt="Hydromelon">
+                </button>
+                <button class="Item" data-item="Spicy Pepper">
+                    <img src="../images/Fruit/Spicy_Pepper.png" alt="Spicy Pepper">
+                </button>
+                <button class="Item" data-item="Voltfruit">
+                    <img src="../images/Fruit/Voltfruit.png" alt="Voltfruit">
+                </button>
+                <button class="Item" data-item="Fleet-Lotus Seeds">
+                    <img src="../images/Fruit/Fleet-Lotus_Seeds.png" alt="Fleet-Lotus Seeds">
+                </button>
+                <button class="Item" data-item="Mighty Bananas">
+                    <img src="../images/Fruit/Mighty_Bananas.png" alt="Mighty Bananas">
+                </button>
+            </div>
+            <div class="Mushrooms category-items" data-category="Mushrooms">
+                <button class="Item" data-item="Big Hearty Truffle">
+                    <img src="../images/Mushrooms/Big_Hearty_Truffle.png" alt="Big Hearty Truffle">
+                </button>
+                <button class="Item" data-item="Hearty Truffle">
+                    <img src="../images/Mushrooms/Hearty_Truffle.png" alt="Hearty Truffle">
+                </button>
+                <button class="Item" data-item="Endura Shroom">
+                    <img src="../images/Mushrooms/Endura_Shroom.png" alt="Endura Shroom">
+                </button>
+                <button class="Item" data-item="Hylian Shroom">
+                    <img src="../images/Mushrooms/Hylian_Shroom.png" alt="Hylian Shroom">
+                </button>
+                <button class="Item" data-item="Stamella Shroom">
+                    <img src="../images/Mushrooms/Stamella_Shroom.png" alt="Stamella Shroom">
+                </button>
+                <button class="Item" data-item="Chillshroom">
+                    <img src="../images/Mushrooms/Chillshroom.png" alt="Chillshroom">
+                </button>
+                <button class="Item" data-item="Sunshroom">
+                    <img src="../images/Mushrooms/Sunshroom.png" alt="Sunshroom">
+                </button>
+                <button class="Item" data-item="Zapshroom">
+                    <img src="../images/Mushrooms/Zapshroom.png" alt="Zapshroom">
+                </button>
+                <button class="Item" data-item="Rushroom">
+                    <img src="../images/Mushrooms/Rushroom.png" alt="Rushroom">
+                </button>
+                <button class="Item" data-item="Razorshroom">
+                    <img src="../images/Mushrooms/Razorshroom.png" alt="Razorshroom">
+                </button>
+                <button class="Item" data-item="Ironshroom">
+                    <img src="../images/Mushrooms/Ironshroom.png" alt="Ironshroom">
+                </button>
+                <button class="Item" data-item="Silent Shroom">
+                    <img src="../images/Mushrooms/Silent_Shroom.png" alt="Silent Shroom">
+                </button>
+            </div>
+            <div class="Plants category-items" data-category="Plants">
+                <button class="Item" data-item="Big Hearty Radish">
+                    Big Hearty Radish
+                </button>
+                <button class="Item" data-item="Hearty Radish">
+                    Hearty Radish
+                </button>
+                <button class="Item" data-item="Endura Carrot">
+                    Endura Carrot
+                </button>
+                <button class="Item" data-item="Hyrule Herb">
+                    Hyrule Herb
+                </button>
+                <button class="Item" data-item="Swift Carrot">
+                    Swift Carrot
+                </button>
+                <button class="Item" data-item="Fortified Pumpkin">
+                    Fortified Pumpkin
+                </button>
+                <button class="Item" data-item="Cool Safflina">
+                    Cool Safflina
+                </button>
+                <button class="Item" data-item="Warm Safflina">
+                    Warm Safflina
+                </button>
+                <button class="Item" data-item="Electric Safflina">
+                    Electric Safflina
+                </button>
+                <button class="Item" data-item="Swift Violet">
+                    Swift Violet
+                </button>
+                <button class="Item" data-item="Mighty Thistle">
+                    Mighty Thistle
+                </button>
+                <button class="Item" data-item="Armoranth">
+                    Armoranth
+                </button>
+                <button class="Item" data-item="Blue Nightshade">
+                    Blue Nightshade
+                </button>
+                <button class="Item" data-item="Silent Princess">
+                    Silent Princess
+                </button>
+                <button class="Item" data-item="Wood">
+                    Wood
+                </button>
+            </div>
+            <div class="Meat category-items" data-category="Meat">
+                <button class="Item" data-item="Raw Gourmet Meat">
+                    Raw Gourmet Meat
+                </button>
+                <button class="Item" data-item="Raw Whole Bird">
+                    Raw Whole Bird
+                </button>
+                <button class="Item" data-item="Raw Prime Meat">
+                    Raw Prime Meat
+                </button>
+                <button class="Item" data-item="Raw Bird Thigh">
+                    Raw Bird Thigh
+                </button>
+                <button class="Item" data-item="Raw Meat">
+                    Raw Meat
+                </button>
+                <button class="Item" data-item="Raw Bird Drumstick">
+                    Raw Bird Drumstick
+                </button>
+            </div>
+            <div class="Miscellaneous category-items" data-category="Miscellaneous">
+                <button class="Item" data-item="Courser Bee Honey">
+                    Courser Bee Honey
+                </button>
+                <button class="Item" data-item="Hylian Rice">
+                    Hylian Rice
+                </button>
+                <button class="Item" data-item="Bird Egg">
+                    Bird Egg
+                </button>
+                <button class="Item" data-item="Tabantha Wheat">
+                    Tabantha Wheat
+                </button>
+                <button class="Item" data-item="Fresh Milk">
+                    Fresh Milk
+                </button>
+                <button class="Item" data-item="Acorn">
+                    Acorn
+                </button>
+                <button class="Item" data-item="Chickaloo Tree Nut">
+                    Chickaloo Tree Nut
+                </button>
+                <button class="Item" data-item="Cane Sugar">
+                    Cane Sugar
+                </button>
+                <button class="Item" data-item="Goat Butter">
+                    Goat Butter
+                </button>
+                <button class="Item" data-item="Goron Spice">
+                    Goron Spice
+                </button>
+                <button class="Item" data-item="Rock Salt">
+                    Rock Salt
+                </button>
+                <button class="Item" data-item="Monster Extract">
+                    Monster Extract
+                </button>
+            </div>
+            <div class="Fish category-items" data-category="Fish">
+                <button class="Item" data-item="Hearty Salmon">
+                    Hearty Salmon
+                </button>
+                <button class="Item" data-item="Hearty Blueshell Snail">
+                    Hearty Blueshell Snail
+                </button>
+                <button class="Item" data-item="Hearty Bass">
+                    Hearty Bass
+                </button>
+                <button class="Item" data-item="Hyrule Bass">
+                    Hyrule Bass
+                </button>
+                <button class="Item" data-item="Staminoka Bass">
+                    Staminoka Bass
+                </button>
+                <button class="Item" data-item="Chillfin Trout">
+                    Chillfin Trout
+                </button>
+                <button class="Item" data-item="Sizzlefin Trout">
+                    Sizzlefin Trout
+                </button>
+                <button class="Item" data-item="Voltfin Trout">
+                    Voltfin Trout
+                </button>
+                <button class="Item" data-item="Stealthfin Trout">
+                    Stealthfin Trout
+                </button>
+                <button class="Item" data-item="Mighty Carp">
+                    Mighty Carp
+                </button>
+                <button class="Item" data-item="Armored Carp">
+                    Armored Carp
+                </button>
+                <button class="Item" data-item="Sanke Carp">
+                    Sanke Carp
+                </button>
+                <button class="Item" data-item="Mighty Porgy">
+                    Mighty Porgy
+                </button>
+                <button class="Item" data-item="Armored Porgy">
+                    Armored Porgy
+                </button>
+                <button class="Item" data-item="Sneaky River Snail">
+                    Sneaky River Snail
+                </button>
+                <button class="Item" data-item="Razorclaw Crab">
+                    Razorclaw Crab
+                </button>
+                <button class="Item" data-item="Ironshell Crab">
+                    Ironshell Crab
+                </button>
+                <button class="Item" data-item="Bright-Eyed Crab">
+                    Bright-Eyed Crab
+                </button>
+            </div>
+            <div class="Critters category-items" data-category="Critters">
+                <button class="Item" data-item="Fairy">
+                    Fairy
+                </button>
+                <button class="Item" data-item="Winterwing Butterfly">
+                    Winterwing Butterfly
+                </button>
+                <button class="Item" data-item="Summerwing Butterfly">
+                    Summerwing Butterfly
+                </button>
+                <button class="Item" data-item="Thunderwing Butterfly">
+                    Thunderwing Butterfly
+                </button>
+                <button class="Item" data-item="Smotherwing Butterfly">
+                    Smotherwing Butterfly
+                </button>
+                <button class="Item" data-item="Cold Darner">
+                    Cold Darner
+                </button>
+                <button class="Item" data-item="Warm Darner">
+                    Warm Darner
+                </button>
+                <button class="Item" data-item="Electric Darner">
+                    Electric Darner
+                </button>
+                <button class="Item" data-item="Restless Cricket">
+                    Restless Cricket
+                </button>
+                <button class="Item" data-item="Bladed Rhino Beetle">
+                    Bladed Rhino Beetle
+                </button>
+                <button class="Item" data-item="Rugged Rhino Beetle">
+                    Rugged Rhino Beetle
+                </button>
+                <button class="Item" data-item="Energetic Rhino Beetle">
+                    Energetic Rhino Beetle
+                </button>
+                <button class="Item" data-item="Sunset Firefly">
+                    Sunset Firefly
+                </button>
+                <button class="Item" data-item="Hot-Footed Frog">
+                    Hot-Footed Frog
+                </button>
+                <button class="Item" data-item="Tireless Frog">
+                    Tireless Frog
+                </button>
+                <button class="Item" data-item="Hightail Lizard">
+                    Hightail Lizard
+                </button>
+                <button class="Item" data-item="Hearty Lizard">
+                    Hearty Lizard
+                </button>
+                <button class="Item" data-item="Fireproof Lizard">
+                    Fireproof Lizard
+                </button>
+            </div>
+            <div class="Stones category-items" data-category="Stones">
+                <button class="Item" data-item="Flint">
+                    Flint
+                </button>
+                <button class="Item" data-item="Amber">
+                    Amber
+                </button>
+                <button class="Item" data-item="Opal">
+                    Opal
+                </button>
+                <button class="Item" data-item="Luminous Stone">
+                    Luminous Stone
+                </button>
+                <button class="Item" data-item="Topaz">
+                    Topaz
+                </button>
+                <button class="Item" data-item="Ruby">
+                    Ruby
+                </button>
+                <button class="Item" data-item="Sapphire">
+                    Sapphire
+                </button>
+                <button class="Item" data-item="Diamond">
+                    Diamond
+                </button>
+            </div>
+            <div class="MonsterParts category-items" data-category="Monster Parts">
+                <button class="Item" data-item="Bokoblin Horn">
+                    Bokoblin Horn
+                </button>
+                <button class="Item" data-item="Bokoblin Fang">
+                    Bokoblin Fang
+                </button>
+                <button class="Item" data-item="Bokoblin Guts">
+                    Bokoblin Guts
+                </button>
+                <button class="Item" data-item="Moblin Horn">
+                    Moblin Horn
+                </button>
+                <button class="Item" data-item="Moblin Fang">
+                    Moblin Fang
+                </button>
+                <button class="Item" data-item="Moblin Guts">
+                    Moblin Guts
+                </button>
+                <button class="Item" data-item="Lizalfos Horn">
+                    Lizalfos Horn
+                </button>
+                <button class="Item" data-item="Lizalfos Talon">
+                    Lizalfos Talon
+                </button>
+                <button class="Item" data-item="Lizalfos Tail">
+                    Lizalfos Tail
+                </button>
+                <button class="Item" data-item="Icy Lizalfos Tail">
+                    Icy Lizalfos Tail
+                </button>
+                <button class="Item" data-item="Red Lizalfos Tail">
+                    Red Lizalfos Tail
+                </button>
+                <button class="Item" data-item="Yellow Lizalfos Tail">
+                    Yellow Lizalfos Tail
+                </button>
+                <button class="Item" data-item="Lynel Horn">
+                    Lynel Horn
+                </button>
+                <button class="Item" data-item="Lynel Hoof">
+                    Lynel Hoof
+                </button>
+                <button class="Item" data-item="Lynel Guts">
+                    Lynel Guts
+                </button>
+                <button class="Item" data-item="Chuchu Jelly">
+                    Chuchu Jelly
+                </button>
+                <button class="Item" data-item="White Chuchu Jelly">
+                    White Chuchu Jelly
+                </button>
+                <button class="Item" data-item="Red Chuchu Jelly">
+                    Red Chuchu Jelly
+                </button>
+                <button class="Item" data-item="Yellow Chuchu Jelly">
+                    Yellow Chuchu Jelly
+                </button>
+                <button class="Item" data-item="Keese Wing">
+                    Keese Wing
+                </button>
+                <button class="Item" data-item="Ice Keese Wing">
+                    Ice Keese Wing
+                </button>
+                <button class="Item" data-item="Fire Keese Wing">
+                    Fire Keese Wing
+                </button>
+                <button class="Item" data-item="Electric Keese Wing">
+                    Electric Keese Wing
+                </button>
+                <button class="Item" data-item="Keese Eyeball">
+                    Keese Eyeball
+                </button>
+                <button class="Item" data-item="Octorok Tentacle">
+                    Octorok Tentacle
+                </button>
+                <button class="Item" data-item="Octorok Eyeball">
+                    Octorok Eyeball
+                </button>
+                <button class="Item" data-item="Octo Balloon">
+                    Octo Balloon
+                </button>
+                <button class="Item" data-item="Molduga Fin">
+                    Molduga Fin
+                </button>
+                <button class="Item" data-item="Molduga Guts">
+                    Molduga Guts
+                </button>
+                <button class="Item" data-item="Hinox Toenail">
+                    Hinox Toenail
+                </button>
+                <button class="Item" data-item="Hinox Tooth">
+                    Hinox Tooth
+                </button>
+                <button class="Item" data-item="Hinox Guts">
+                    Hinox Guts
+                </button>
+            </div>
+            <div class="AncientParts category-items" data-category="Ancient Parts">
+                <button class="Item" data-item="Ancient Screw">
+                    Ancient Screw
+                </button>
+                <button class="Item" data-item="Ancient Spring">
+                    Ancient Spring
+                </button>
+                <button class="Item" data-item="Ancient Gear">
+                    Ancient Gear
+                </button>
+                <button class="Item" data-item="Ancient Shaft">
+                    Ancient Shaft
+                </button>
+                <button class="Item" data-item="Ancient Core">
+                    Ancient Core
+                </button>
+                <button class="Item" data-item="Giant Ancient Core">
+                    Giant Ancient Core
+                </button>
+            </div>
+            <div class="DLCAncientParts category-items" data-category="DLC Ancient Parts">
+                <button class="Item" data-item="Guardian Claw">
+                    Guardian Claw
+                </button>
+                <button class="Item" data-item="High-Yield Ancient Furnace">
+                    High-Yield Ancient Furnace
+                </button>
+                <button class="Item" data-item="Robbie's Maintenance Oil">
+                    Robbie's Maintenance Oil
+                </button>
+                <button class="Item" data-item="Robbie's Machine Lubricant">
+                    Robbie's Machine Lubricant
+                </button>
+                <button class="Item" data-item="Robbie's Curing Agent">
+                    Robbie's Curing Agent
+                </button>
+            </div>
+            <div class="TrophiesReports category-items" data-category="Trophies/Reports">
+                <button class="Item" data-item="Guardian Trophy">
+                    Guardian Trophy
+                </button>
+                <button class="Item" data-item="Molduga Trophy">
+                    Molduga Trophy
+                </button>
+                <button class="Item" data-item="Stone Talus Trophy">
+                    Stone Talus Trophy
+                </button>
+                <button class="Item" data-item="Hinox Trophy">
+                    Hinox Trophy
+                </button>
+                <button class="Item" data-item="Lynel Trophy">
+                    Lynel Trophy
+                </button>
+                <button class="Item" data-item="Moblin Trophy">
+                    Moblin Trophy
+                </button>
+                <button class="Item" data-item="Wizzrobe Trophy">
+                    Wizzrobe Trophy
+                </button>
+                <button class="Item" data-item="Bokoblin Trophy">
+                    Bokoblin Trophy
+                </button>
+                <button class="Item" data-item="Lizalfos Trophy">
+                    Lizalfos Trophy
+                </button>
+                <button class="Item" data-item="Chuchu Trophy">
+                    Chuchu Trophy
+                </button>
+                <button class="Item" data-item="Keese Trophy">
+                    Keese Trophy
+                </button>
+                <button class="Item" data-item="Octorok Trophy">
+                    Octorok Trophy
+                </button>
+                <button class="Item" data-item="Stone Pebblit Trophy">
+                    Stone Pebblit Trophy
+                </button>
+                <button class="Item" data-item="Report: Monster Ecology">
+                    Report: Monster Ecology
+                </button>
+                <button class="Item" data-item="Report: Relic Analysis">
+                    Report: Relic Analysis
+                </button>
+                <button class="Item" data-item="Report: Battle Records">
+                    Report: Battle Records
+                </button>
+                <button class="Item" data-item="Report: Material Properties">
+                    Report: Material Properties
+                </button>
+                <button class="Item" data-item="Report: Vicious Monsters">
+                    Report: Vicious Monsters
+                </button>
+                <button class="Item" data-item="Report: Hidden Battles">
+                    Report: Hidden Battles
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="GeneralInfo">
+        <h2 id="itemName">Select an Item</h2>
+        <p>Normal Price: <span id="normalRupees">-</span></p>
+        <p>Specialty Merchant: <span id="specialMerchant">-</span></p>
+        <p>Specialty Price: <span id="specialRupees">-</span></p>
+    </div>
+    <div class="ItemFinding">
+        <div class="Highest">
+            <h3>Highest Mission</h3>
+            <p>Name: <span id="highestName">-</span></p>
+            <p>Time: <span id="highestTime">-</span></p>
+            <p>Number: <span id="highestNumber">-</span></p>
+        </div>
+
+        <div class="Fastest">
+            <h3>Fastest Mission</h3>
+            <p>Name: <span id="fastestName">-</span></p>
+            <p>Time: <span id="fastestTime">-</span></p>
+            <p>Number: <span id="fastestNumber">-</span></p>
+        </div>
+
+        <div class="Efficient">
+            <h3>Most Efficient Mission</h3>
+            <p>Name: <span id="efficientName">-</span></p>
+            <p>Time: <span id="efficientTime">-</span></p>
+            <p>Number: <span id="efficientNumber">-</span></p>
+            <p>Items per minute: <span id="efficientRate">-</span></p>
+        </div>
+    </div>
+    <footer>
+        <p>Copyright Kimber Zatylny 2026</p>
+
+    </footer>
+</body>
+</html>

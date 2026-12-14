@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/missions.css">
+    <title>Missions</title>
+</head>
+<body>
+    <header>
+        <img src="../images/AoC-Logo.png">
+        <h1>Age of Calamity Mission and Item Guide</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="missions.html">Mission Map</a>
+            <a href="items.html">Item Search</a>
+        </nav>
+    </header>
+    <div class="mission-heading">
+        <h1>Choose a Mission</h1>
+        <p>
+            Disclaimer: The mission guide is still under development.
+            Not all missions have been added yet, and some information is
+            temporary. This is an early representation of what the page
+            will eventually look like.
+        </p>
+    </div>    <div class="map-box">
+        <img class="sheikah-template" src="../images/MapsofHyrule/Map/SheikahSlateTemplate.png" alt="Sheikah Slate Background">
+        <img class="sheikah-overlay" src="../images/MapsofHyrule/Map/SheikahSlateOverlay.png" alt="Sheikah Slate Overlay">
+        <div class="maps">
+
+            <!-- Full Map -->
+            <div class="map-container full-map" id="fullMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/WholeMap.png"
+                        alt="Whole Map of Hyrule">
+                </div>
+            </div>
+            <!-- Plans: Akkala, Eldin, Necluda ONLY -->
+            <!-- Akkala -->
+            <div class="map-container akkala-map" id="akkalaMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Akkala.png"
+                        alt="Akkala Map">
+
+                    <!-- Mission icons -->
+
+                    <img class="mission-marker main-mission"
+                        src="../images/MapsofHyrule/Icons/MainMissionIcon.png"
+                        alt="Akkala Tower"
+                        style="--x: 28.5%; --y: 62%; --size: 10%;">
+
+                    <img class="mission-marker main-mission"
+                        src="../images/MapsofHyrule/Icons/MainMissionIcon.png"
+                        alt="Relentless as a Waterfall"
+                        style="--x: 16.7%; --y: 68.6%; --size: 10%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Fairy Fountain: Battlefield"
+                        style="--x: 45.5%; --y: 55.2%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Monk's Training"
+                        style="--x: 29%; --y: 48%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Stronger Yet"
+                        style="--x: 49%; --y: 72%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Anti-Flame & Ice Training"
+                        style="--x: 28.5%; --y: 68.6%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Defend Akkala Citadel"
+                        style="--x: 37%; --y: 51%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Hair-Width Trial: Expert"
+                        style="--x: 45.7%; --y: 60.3%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="The Guardians Counterattack"
+                        style="--x: 35.3%; --y: 56%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Terrako's Training"
+                        style="--x: 14.4%; --y: 57.8%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Ganon's Training"
+                        style="--x: 40.5%; --y: 65%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="The Master Kohga Chronicles!"
+                        style="--x: 14%; --y: 62%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Harbingers of the Calamity"
+                        style="--x: 47.8%; --y: 48.5%; --size: 6%;">
+
+                    <img class="mission-marker challenge-ex"
+                        src="../images/MapsofHyrule/Icons/ChallengeEXIcon.png"
+                        alt="EX The Final Battle"
+                        style="--x: 65.5%; --y: 53%; --size: 6%;">
+
+                </div>
+            </div>
+
+            <!-- Central Hyrule -->
+            <div class="map-container central-map" id="centralMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/CentralHyrule.png"
+                        alt="Central Hyrule Map">
+                </div>
+            </div>
+
+            <!-- Eldin -->
+            <div class="map-container eldin-map" id="eldinMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Eldin.png"
+                        alt="Eldin Map">
+
+                    <!-- Mission icons -->
+
+                    <img class="mission-marker main-mission"
+                        src="../images/MapsofHyrule/Icons/MainMissionIcon.png"
+                        alt="Daruk, the Goron Hero"
+                        style="--x: 63.4%; --y: 38.4%; --size: 8.5%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Daruk's Training"
+                        style="--x: 17.9%; --y: 62.4%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Cross the Volcano"
+                        style="--x: 45.2%; --y: 75.2%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Daily Drills: Goron"
+                        style="--x: 49%; --y: 53%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Tough Bulwark of the Gorons"
+                        style="--x: 51%; --y: 15%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Anti-Flame Training: III"
+                        style="--x: 49%; --y: 53%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Anti-Flame & Lightning Training"
+                        style="--x: 49%; --y: 53%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Apprentice Yunobo"
+                        style="--x: 49%; --y: 53%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Goron-Style Barbecue"
+                        style="--x: 49%; --y: 53%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Hunting for Gemstones"
+                        style="--x: 38%; --y: 18%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Polishing His Technique"
+                        style="--x: 10%; --y: 28%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Gerudo Fury"
+                        style="--x: 34%; --y: 81.5%; --size: 6%;">
+                        
+                    <img class="mission-marker challenge-ex"
+                        src="../images/MapsofHyrule/Icons/ChallengeEXIcon.png"
+                        alt="EX Ancient Threats"
+                        style="--x: 16%; --y: 54.5%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Hair-Width Trial: Expert+"
+                        style="--x: 49%; --y: 53%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Rampaging Malice"
+                        style="--x: 15%; --y: 20%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Defeating Destiny"
+                        style="--x: 49%; --y: 85%; --size: 6%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="The Fiercest of Foes"
+                        style="--x: 40.2%; --y: 83%; --size: 6%;">
+                </div>
+            </div>
+
+            <!-- Faron -->
+            <div class="map-container faron-map" id="faronMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Faron.png"
+                        alt="Faron Map">
+                </div>
+            </div>
+
+            <!-- Gerudo -->
+            <div class="map-container gerudo-map" id="gerudoMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Gerudo.png"
+                        alt="Gerudo Map">
+                </div>
+            </div>
+
+            <!-- Lanayru -->
+            <div class="map-container lanayru-map" id="lanayruMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Lanayru.png"
+                        alt="Lanayru Map">
+                </div>
+            </div>
+
+            <!-- Necluda -->
+            <div class="map-container necluda-map" id="necludaMap">
+                <div class="map-art">
+
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Necluda.png"
+                        alt="Necluda Map">
+
+                    <!-- Mission icons -->
+
+                    <img class="mission-marker main-mission"
+                        src="../images/MapsofHyrule/Icons/MainMissionIcon.png"
+                        alt="Each Step Like Thunder"
+                        style="--x: 45.25%; --y: 29.8%; --size: 4%;">
+
+                    <img class="mission-marker main-mission-ex"
+                        src="../images/MapsofHyrule/Icons/MainMissionEXIcon.png"
+                        alt="EX Battle for Kakariko Village"
+                        style="--x: 25.4%; --y: 8.8%; --size: 5%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="Sibling Bonds"
+                        style="--x: 37%; --y: 43.5%; --size: 3%;">
+
+                    <img class="mission-marker challenge-ex"
+                        src="../images/MapsofHyrule/Icons/ChallengeEXIcon.png"
+                        alt="EX Purah & Robbie's Training"
+                        style="--x: 42.8%; --y: 9.5%; --size: 3.2%;">
+
+                    <img class="mission-marker challenge-ex"
+                        src="../images/MapsofHyrule/Icons/ChallengeEXIcon.png"
+                        alt="EX Zelda's Culinary Research"
+                        style="--x: 39.3%; --y: 38%; --size: 3%;">
+
+                    <img class="mission-marker challenge"
+                        src="../images/MapsofHyrule/Icons/ChallengeIcon.png"
+                        alt="The Siege of Fort Hateno"
+                        style="--x: 36.5%; --y: 29%; --size: 3%;">
+
+                </div>
+            </div>
+
+            <!-- Tabantha -->
+            <div class="map-container tabantha-map" id="tabanthaMap">
+                <div class="map-art">
+                    <img class="region-map"
+                        src="../images/MapsofHyrule/Map/Tabantha.png"
+                        alt="Tabantha Map">
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="map-selectors">
+        <div class="FullMapSelect" onclick="changeMap('fullMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Full Map</p></div>
+        </div>
+        <div class="AkkalaSelect" onclick="changeMap('akkalaMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Akkala</p></div>
+        </div>
+        <div class="CentralHyruleSelect" onclick="changeMap('centralMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Central Hyrule</p></div>
+        </div>
+        <div class="EldinSelect" onclick="changeMap('eldinMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Eldin</p></div>
+        </div>
+        <div class="FaronSelect" onclick="changeMap('faronMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Faron</p></div>
+        </div>
+        <div class="GerudoSelect" onclick="changeMap('gerudoMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Gerudo</p></div>
+        </div>
+        <div class="LanayruSelect" onclick="changeMap('lanayruMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Lanayru</p></div>
+        </div>
+        <div class="NecludaSelect" onclick="changeMap('necludaMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Necluda</p></div>
+        </div>
+        <div class="TabanthaSelect" onclick="changeMap('tabanthaMap')">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <div class="selecting-text"><p>Tabantha</p></div>
+        </div>
+    </div>
+    <div class="mission-info">
+        <!-- <div class="bm-mp-buttons">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+            <img src="../images/InventoryIcons/InventoryTemplate.png">
+        </div> -->
+
+        <div class="general-info">
+            <div class="general-info-icon">
+                <img src="../images/MapsofHyrule/Icons/ChallengeEXIcon.png">
+                <img src="../images/MapsofHyrule/Icons/ChallengeIcon.png">
+                <img src="../images/MapsofHyrule/Icons/MainMissionEXIcon.png">
+                <img src="../images/MapsofHyrule/Icons/MainMissionIcon.png">
+
+                <div class="temporary-text-1">
+                    <p>Akkala Tower</p>
+                    <p>Region: Akkala</p>
+                    <p>Recommended Level: 25</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="run-info">
+            <div class="temporary-text-2">
+                <p>Avg Time: 07:48</p>
+                <p>Avg Rupees: 704</p>
+                <p>Slot 1</p>
+                <p>Slot 2</p>
+                <p>Slot 3</p>
+                <p>Slot 4</p>
+                <p>Forced Characters</p>
+            </div>
+        </div>
+    </div>
+    <script src="../javascript/missions.js"></script>
+</body>
+</html>
