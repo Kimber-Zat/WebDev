@@ -1,0 +1,160 @@
+Item,Category,Normal Price,Specialty Merchant,Specialty Price
+Hearty Durian,Fruits,15,,
+Palm Fruit,Fruits,4,,
+Wildberry,Fruits,3,,
+Hydromelon,Fruits,4,,
+Spicy Pepper,Fruits,3,,
+Voltfruit,Fruits,4,,
+Fleet-Lotus Seeds,Fruits,5,,
+Mighty Bananas,Fruits,5,,
+Big Hearty Truffle,Mushrooms,15,,
+Hearty Truffle,Mushrooms,6,,
+Endura Shroom,Mushrooms,6,,
+Hylian Shroom,Mushrooms,3,,
+Stamella Shroom,Mushrooms,5,,
+Chillshroom,Mushrooms,4,,
+Sunshroom,Mushrooms,4,,
+Zapshroom,Mushrooms,4,,
+Rushroom,Mushrooms,3,,
+Razorshroom,Mushrooms,5,,
+Ironshroom,Mushrooms,5,,
+Silent Shroom,Mushrooms,3,,
+Big Hearty Radish,Plants,15,,
+Hearty Radish,Plants,8,,
+Endura Carrot,Plants,30,,
+Hyrule Herb,Plants,3,,
+Swift Carrot,Plants,4,,
+Fortified Pumpkin,Plants,5,,
+Cool Safflina,Plants,3,,
+Warm Safflina,Plants,3,,
+Electric Safflina,Plants,3,,
+Swift Violet,Plants,10,,
+Mighty Thistle,Plants,5,,
+Armoranth,Plants,5,,
+Blue Nightshade,Plants,4,,
+Silent Princess,Plants,40,,
+Wood,Plants,2,,
+Raw Gourmet Meat,Meat,35,Ettu (Zora),87
+Raw Whole Bird,Meat,35,Ettu (Zora),87
+Raw Prime Meat,Meat,15,Ettu (Zora),37
+Raw Bird Thigh,Meat,15,Ettu (Zora),37
+Raw Meat,Meat,8,Ettu (Zora),20
+Raw Bird Drumstick,Meat,8,Ettu (Zora),20
+Courser Bee Honey,Miscellaneous,10,Bena (Hylian),25
+Hylian Rice,Miscellaneous,3,Bena (Hylian),7
+Bird Egg,Miscellaneous,3,Bena (Hylian),7
+Tabantha Wheat,Miscellaneous,3,Bena (Hylian),7
+Fresh Milk,Miscellaneous,3,Bena (Hylian),7
+Acorn,Miscellaneous,2,Bena (Hylian),5
+Chickaloo Tree Nut,Miscellaneous,3,Bena (Hylian),7
+Cane Sugar,Miscellaneous,3,Bena (Hylian),7
+Goat Butter,Miscellaneous,3,Bena (Hylian),7
+Goron Spice,Miscellaneous,4,Bena (Hylian),10
+Rock Salt,Miscellaneous,2,Bena (Hylian),5
+Monster Extract,Miscellaneous,3,Bena (Hylian),7
+Hearty Salmon,Fish,10,,
+Hearty Blueshell Snail,Fish,15,,
+Hearty Bass,Fish,18,,
+Hyrule Bass,Fish,6,,
+Staminoka Bass,Fish,18,,
+Chillfin Trout,Fish,6,,
+Sizzlefin Trout,Fish,6,,
+Voltfin Trout,Fish,6,,
+Stealthfin Trout,Fish,10,,
+Mighty Carp,Fish,10,,
+Armored Carp,Fish,10,,
+Sanke Carp,Fish,20,,
+Mighty Porgy,Fish,10,,
+Armored Porgy,Fish,10,,
+Sneaky River Snail,Fish,6,,
+Razorclaw Crab,Fish,8,,
+Ironshell Crab,Fish,8,,
+Bright-Eyed Crab,Fish,10,,
+Fairy,Critters,,,
+Winterwing Butterfly,Critters,2,Monda (Hylian),5
+Summerwing Butterfly,Critters,2,Monda (Hylian),5
+Thunderwing Butterfly,Critters,2,Monda (Hylian),5
+Smotherwing Butterfly,Critters,2,Monda (Hylian),5
+Cold Darner,Critters,2,Monda (Hylian),5
+Warm Darner,Critters,2,Monda (Hylian),5
+Electric Darner,Critters,2,Monda (Hylian),5
+Restless Cricket,Critters,2,Monda (Hylian),5
+Bladed Rhino Beetle,Critters,4,Monda (Hylian),10
+Rugged Rhino Beetle,Critters,4,Monda (Hylian),10
+Energetic Rhino Beetle,Critters,30,Monda (Hylian),75
+Sunset Firefly,Critters,2,Monda (Hylian),5
+Hot-Footed Frog,Critters,2,Monda (Hylian),5
+Tireless Frog,Critters,20,Monda (Hylian),50
+Hightail Lizard,Critters,2,Monda (Hylian),5
+Hearty Lizard,Critters,20,Monda (Hylian),50
+Fireproof Lizard,Critters,5,Monda (Hylian),15
+Flint,Stones,5,Dayfah (Gerudo),12
+Amber,Stones,30,Dayfah (Gerudo),75
+Opal,Stones,60,Dayfah (Gerudo),150
+Luminous Stone,Stones,70,Dayfah (Gerudo),175
+Topaz,Stones,180,Dayfah (Gerudo),450
+Ruby,Stones,210,Dayfah (Gerudo),525
+Sapphire,Stones,260,Dayfah (Gerudo),650
+Diamond,Stones,500,Dayfah (Gerudo),1250
+Bokoblin Horn,Monster Parts,3,Segimo (Rito),7
+Bokoblin Fang,Monster Parts,8,Segimo (Rito),20
+Bokoblin Guts,Monster Parts,20,Segimo (Rito),50
+Moblin Horn,Monster Parts,5,Segimo (Rito),12
+Moblin Fang,Monster Parts,12,Segimo (Rito),30
+Moblin Guts,Monster Parts,25,Segimo (Rito),62
+Lizalfos Horn,Monster Parts,10,Segimo (Rito),25
+Lizalfos Talon,Monster Parts,15,Segimo (Rito),37
+Lizalfos Tail,Monster Parts,28,Segimo (Rito),70
+Icy Lizalfos Tail,Monster Parts,35,Segimo (Rito),87
+Red Lizalfos Tail,Monster Parts,35,Segimo (Rito),87
+Yellow Lizalfos Tail,Monster Parts,35,Segimo (Rito),87
+Lynel Horn,Monster Parts,40,Segimo (Rito),100
+Lynel Hoof,Monster Parts,50,Segimo (Rito),125
+Lynel Guts,Monster Parts,200,Segimo (Rito),500
+Chuchu Jelly,Monster Parts,5,Segimo (Rito),12
+White Chuchu Jelly,Monster Parts,10,Segimo (Rito),25
+Red Chuchu Jelly,Monster Parts,10,Segimo (Rito),25
+Yellow Chuchu Jelly,Monster Parts,10,Segimo (Rito),25
+Keese Wing,Monster Parts,2,Segimo (Rito),5
+Ice Keese Wing,Monster Parts,6,Segimo (Rito),15
+Fire Keese Wing,Monster Parts,6,Segimo (Rito),15
+Electric Keese Wing,Monster Parts,6,Segimo (Rito),15
+Keese Eyeball,Monster Parts,20,Segimo (Rito),50
+Octorok Tentacle,Monster Parts,10,Segimo (Rito),25
+Octorok Eyeball,Monster Parts,25,Segimo (Rito),62
+Octo Balloon,Monster Parts,5,Segimo (Rito),12
+Molduga Fin,Monster Parts,30,Segimo (Rito),75
+Molduga Guts,Monster Parts,110,Segimo (Rito),275
+Hinox Toenail,Monster Parts,20,Segimo (Rito),50
+Hinox Tooth,Monster Parts,35,Segimo (Rito),87
+Hinox Guts,Monster Parts,80,Segimo (Rito),200
+Ancient Screw,Ancient Parts,12,Cherla (Sheikah),30
+Ancient Spring,Ancient Parts,15,Cherla (Sheikah),37
+Ancient Gear,Ancient Parts,30,Cherla (Sheikah),75
+Ancient Shaft,Ancient Parts,40,Cherla (Sheikah),100
+Ancient Core,Ancient Parts,80,Cherla (Sheikah),200
+Giant Ancient Core,Ancient Parts,200,Cherla (Sheikah),500
+Guardian Claw,DLC Ancient Parts,,,
+High-Yield Ancient Furnace,DLC Ancient Parts,,,
+Robbie's Maintenance Oil,DLC Ancient Parts,,,
+Robbie's Machine Lubricant,DLC Ancient Parts,,,
+Robbie's Curing Agent,DLC Ancient Parts,,,
+Guardian Trophy,Trophies/Reports,,,
+Molduga Trophy,Trophies/Reports,,,
+Stone Talus Trophy,Trophies/Reports,,,
+Hinox Trophy,Trophies/Reports,,,
+Lynel Trophy,Trophies/Reports,,,
+Moblin Trophy,Trophies/Reports,,,
+Wizzrobe Trophy,Trophies/Reports,,,
+Bokoblin Trophy,Trophies/Reports,,,
+Lizalfos Trophy,Trophies/Reports,,,
+Chuchu Trophy,Trophies/Reports,,,
+Keese Trophy,Trophies/Reports,,,
+Octorok Trophy,Trophies/Reports,,,
+Stone Pebblit Trophy,Trophies/Reports,,,
+Report: Monster Ecology,Trophies/Reports,,,
+Report: Relic Analysis,Trophies/Reports,,,
+Report: Battle Records,Trophies/Reports,,,
+Report: Material Properties,Trophies/Reports,,,
+Report: Vicious Monsters,Trophies/Reports,,,
+Report: Hidden Battles,Trophies/Reports,,,

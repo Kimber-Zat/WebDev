@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #76615d;
+
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+
+    grid-template-rows:
+        auto
+        auto
+        80px
+        220px
+        220px
+        auto;
+}
+
+header {
+    grid-column: 1/3;
+    grid-row: 1;
+}
+
+h1 {
+    grid-column: 1 / 3;
+    grid-row: 2;
+}
+
+.map-box {
+    grid-column: 1;
+    grid-row: 3/6;
+}
+
+.mission-info {
+    display: contents;
+}
+
+.bm-mp-buttons {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.general-info {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.run-info {
+    grid-column: 2;
+    grid-row: 5;
+}
+
+.map-selectors {
+    grid-column: 1 / 3;
+    grid-row: 6;
+}

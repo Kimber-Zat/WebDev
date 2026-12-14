@@ -1,0 +1,308 @@
+/* Fonts */
+
+@font-face {
+    font-family: 'Arpona';
+    src: url('../../Fonts/ArponaExtraBold/ArponaExtraBold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'RodinPro';
+    src: url('../../Fonts/FOT-RodinPro/FOT-RodinPro.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Default font */
+
+body {
+    font-family: 'RodinPro', Arial, sans-serif;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    font-family: 'Arpona', 'Times New Roman', serif;
+}
+
+
+
+body {
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-columns: 60% 40%;
+    background-image: url("../images/SheikahSlate/SheikahSlateMiddle.png");
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    grid-column: 1/3;
+    background-color: #967b62;
+    color: black;
+    padding: 15px 25px;
+
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    text-align: center;
+}
+
+header img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    width: 110px;
+    height: auto;
+    border-radius: 50%;
+}
+
+header h1 {
+    font-family: 'Arpona', 'Times New Roman';
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+nav {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 5px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer {
+    grid-column: 1/3;
+    grid-row: 5/6;
+    background-color: #967b62;
+    color: black;
+    text-align: center;
+    padding: 5px;
+}
+
+/* Item selection */
+
+.ItemSelection {
+    grid-column: 1/2;
+    grid-row: 3/5;
+    color: antiquewhite;
+    padding: 5px;
+    background-color: #3e83dd4a;
+}
+
+.ItemArray {
+    max-height: 675px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px;
+}
+
+.category-items {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.category-items[hidden] {
+    display: none !important;
+}
+
+/* Category navigation */
+
+.ItemNav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-around;
+    background-color: #D8DBE2;
+    padding: 5px;
+}
+
+.CategoryButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.CategoryButton img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.CategoryButton.selected {
+    background-color: rgb(189, 194, 208);
+    border-radius: 8px;
+    outline: 2px solid gray;
+}
+
+/* Individual inventory slots */
+
+.Item {
+    background-image: url("../images/Inventory/IndItemBackground.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    aspect-ratio: 1 / 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+}
+
+.Item img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}
+
+/* Selected item */
+
+.Item.selected {
+    outline: 3px solid gold;
+    border-radius: 8px;
+}
+
+/* Item information */
+
+.GeneralInfo {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    padding: 10px 20px;
+    margin: 5px;
+
+    background-image: url(../images/InventoryIcons/InventoryTemplate.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.GeneralInfo h2 {
+    margin-top: 5px;
+    color: #f8e3c8;
+}
+
+.GeneralInfo h2,
+.GeneralInfo p {
+    margin-left: 20px;
+}
+
+/* Mission information */
+
+.ItemFinding {
+    grid-column: 2/3;
+    grid-row: 4/5;
+    padding: 5px;
+}
+
+.Highest,
+.Fastest,
+.Efficient {
+    background-image: url(../images/InventoryIcons/InventoryTemplate.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+}
+
+.Highest h3,
+.Fastest h3,
+.Efficient h3 {
+    color: #f8e3c8;
+}
+
+.Highest h3,
+.Highest p,
+.Fastest h3,
+.Fastest p,
+.Efficient h3,
+.Efficient p {
+    margin-left: 20px;
+}
+
+/* Buttons */
+
+button {
+    color: white;
+}
+
+
+
+/* Smaller screens */
+
+@media (max-width: 800px) {
+
+    /* Change the page to one column */
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    /* Put all sections underneath each other */
+    header,
+    .under-header,
+    .ItemSelection,
+    .GeneralInfo,
+    .ItemFinding,
+    footer {
+        grid-column: 1/2;
+        grid-row: auto;
+    }
+
+    /* Give the information sections some space */
+    .GeneralInfo {
+        margin: 10px;
+        padding: 10px 20px;
+    }
+
+    .ItemFinding {
+        padding: 10px;
+    }
+
+    /* Make the category icons smaller */
+    .CategoryButton img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .ItemNav {
+        gap: 4px;
+    }
+
+    /* Display items in 3 columns */
+    .category-items {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Make the inventory section a little shorter */
+    .ItemArray {
+        max-height: 450px;
+    }
+}
